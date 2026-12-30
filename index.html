@@ -1026,6 +1026,64 @@ html.motion-disabled .credentials-drift { animation-play-state:paused!important;
 @media(max-width:780px) { #projects #restaurant-pos-lite { grid-template-columns:1fr; padding:25px; gap:23px; } }
 @media print { #projects #restaurant-pos-lite { display:block; } #restaurant-pos-lite .pos-scope { margin-top:16px; background:#fff; } }
 </style>
+<style id="unobstructed-portrait-layout">
+/* Keep the photo clear of all text and moving cards, on every screen size. */
+.motion-hero .personal-portrait {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  height:auto; gap:12px; align-items:stretch; align-content:start;
+  margin-top:0;
+}
+.personal-portrait .portrait-frame {
+  position:relative; inset:auto; grid-column:1/-1; width:100%; height:auto;
+  display:flex; flex-direction:column; overflow:hidden;
+  border:6px solid #fff; border-radius:25px; background:#fff;
+  box-shadow:0 20px 60px -30px #24468455;
+}
+.personal-portrait .profile-portrait-media {
+  position:relative; inset:auto; transform:none!important; overflow:hidden;
+}
+.personal-portrait .profile-photo {
+  display:block; width:100%; height:auto; object-fit:contain; object-position:center;
+}
+.personal-portrait .hero-photo-shade { display:none; }
+.personal-portrait .visual-label {
+  position:static; align-self:flex-start; margin:18px 20px 0;
+  color:#38507a; background:#edf3ff; border:1px solid #dee8ff;
+  font-size:10px; padding:6px 10px;
+}
+.personal-portrait .visual-statement {
+  position:static; padding:12px 20px 21px; color:var(--ink);
+}
+.personal-portrait .visual-overline { color:#536887; font-size:10px; margin-bottom:7px; }
+.personal-portrait .visual-statement h2 {
+  color:var(--ink); text-shadow:none; font-size:clamp(22px,2.15vw,28px); line-height:1.25;
+}
+.personal-portrait .floating-note {
+  position:static; inset:auto; transform:none!important; z-index:auto;
+  width:auto; min-width:0; max-width:none; border-radius:12px;
+  padding:13px 11px; gap:9px; box-shadow:0 6px 22px -15px #1f498261;
+}
+.personal-portrait .floating-note > div { min-width:0; }
+.personal-portrait .floating-note strong { font-size:12px; line-height:1.45; }
+.personal-portrait .floating-note span { font-size:10px; line-height:1.45; }
+.personal-portrait .floating-note .icon { flex:0 0 32px; width:32px; height:32px; }
+.personal-portrait .teamwork-inset { display:none; }
+.personal-portrait .visual-footnote {
+  position:static; grid-column:1/-1; white-space:normal; padding:3px 4px 0;
+  font-size:10px; line-height:1.5;
+}
+@media (max-width:480px) {
+  .motion-hero .personal-portrait { grid-template-columns:1fr; gap:10px; }
+  .personal-portrait .portrait-frame { border-width:5px; border-radius:21px; }
+  .personal-portrait .visual-label { margin:15px 16px 0; }
+  .personal-portrait .visual-statement { padding:10px 16px 18px; }
+  .personal-portrait .visual-statement h2 { font-size:23px; }
+  .personal-portrait .floating-note { padding:12px 14px; }
+  .personal-portrait .floating-note strong { font-size:13px; }
+  .personal-portrait .floating-note span { font-size:11px; }
+  .motion-hero .hero-foot { margin-top:28px; }
+}
+</style>
 </head>
 <body data-design-edition="visual-story-v4" id="top">
 <div aria-hidden="true" class="reading-progress"><span id="reading-progress-fill"></span></div><a class="skip-link" href="#main">Skip to content</a>
