@@ -1010,6 +1010,22 @@ html.motion-disabled .credentials-drift { animation-play-state:paused!important;
   .motion-hero .hero-challenge { font-size:16px; }
 }
 </style>
+<style id="restaurant-pos-feature-styles">
+#projects #restaurant-pos-lite { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:32px; align-items:center; padding:32px; margin:0 0 22px; }
+#projects #restaurant-pos-lite h3 { font-size:clamp(25px,3vw,34px); min-height:0; margin:0 0 13px; letter-spacing:-.8px; }
+#restaurant-pos-lite .pos-heading { display:flex; align-items:center; gap:12px; margin-bottom:22px; }
+#restaurant-pos-lite .pos-heading .project-type { margin:0; color:var(--blue); font-weight:600; }
+#restaurant-pos-lite .pos-description { color:var(--muted); font-size:14px; line-height:1.8; margin-bottom:18px; }
+#restaurant-pos-lite .tags { margin:0 0 23px; }
+#restaurant-pos-lite .pos-link { margin-bottom:13px; }
+#restaurant-pos-lite .pos-status { font-size:11px; color:var(--muted); margin:0; }
+#restaurant-pos-lite .pos-scope { min-width:0; background:linear-gradient(135deg,#f1f7ff,#f4f0ff); border:1px solid #dce5fa; border-radius:14px; padding:23px; }
+#restaurant-pos-lite .pos-scope h4 { font-size:15px; margin:0 0 13px; }
+#restaurant-pos-lite .pos-scope ul { margin:0; padding-left:18px; color:var(--muted); font-size:13px; line-height:1.75; }
+#restaurant-pos-lite .pos-scope li+li { margin-top:6px; }
+@media(max-width:780px) { #projects #restaurant-pos-lite { grid-template-columns:1fr; padding:25px; gap:23px; } }
+@media print { #projects #restaurant-pos-lite { display:block; } #restaurant-pos-lite .pos-scope { margin-top:16px; background:#fff; } }
+</style>
 </head>
 <body data-design-edition="visual-story-v4" id="top">
 <div aria-hidden="true" class="reading-progress"><span id="reading-progress-fill"></span></div><a class="skip-link" href="#main">Skip to content</a>
@@ -1176,13 +1192,24 @@ html.motion-disabled .credentials-drift { animation-play-state:paused!important;
 <div class="floating-symbol symbol-three" data-scroll-layer="42"><span class="ambient-float">{ }</span></div>
 </div>
 <div class="container">
-<div class="section-head"><p class="eyebrow">04 / Selected work</p><h2 class="section-title" id="projects-title">Technology with a purpose.</h2><p class="section-copy">A selection of applications from my development experience.</p></div>
+<div class="section-head"><p class="eyebrow">04 / Selected work</p><h2 class="section-title" id="projects-title">Technology with a purpose.</h2><p class="section-copy">A selection of professional applications and personal projects that connect technology with everyday business needs.</p></div>
+<article class="project-card" id="restaurant-pos-lite" aria-labelledby="pos-title">
+<div>
+<div class="pos-heading"><div class="project-icon"><svg aria-hidden="true" class="icon"><use href="#i-receipt"></use></svg></div><p class="project-type">Featured personal project · December 2026</p></div>
+<h3 id="pos-title">Restaurant POS Lite</h3>
+<p class="pos-description">A full-stack restaurant point-of-sale application inspired by my experience in restaurant operations. Built to connect everyday order-taking with menu management and sales insights, while applying modern web development and cloud engineering practices.</p>
+<div class="tags"><span class="tag">C# / .NET 10</span><span class="tag">ASP.NET Core</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">EF Core</span><span class="tag">Google Cloud</span></div>
+<a class="button button-primary pos-link" href="https://github.com/pmistry2512/restaurant-pos-lite" target="_blank" rel="noopener noreferrer">View project on GitHub <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg><span class="sr-only"> (opens in a new tab)</span></a>
+<p class="pos-status">Source code available on GitHub. Cloud demo is currently offline.</p>
+</div>
+<div class="pos-scope"><h4>What I built</h4><ul><li>Menu and product availability management with RESTful APIs.</li><li>Point-of-sale interface for order entry and checkout.</li><li>Manager dashboard for sales and order metrics.</li><li>JWT authentication and role-based access control.</li><li>PostgreSQL data persistence and EF Core migrations.</li></ul></div>
+</article>
 <div class="projects-grid">
 <article class="project-card project-blue"><div aria-hidden="true" class="project-miniature"><div class="mock-sidebar"></div><div class="mock-content"><div class="mock-heading"></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-lines"><i></i><i></i><i></i></div></div></div><div class="project-top"><div class="project-icon"><svg aria-hidden="true" class="icon"><use href="#i-window"></use></svg></div><span class="project-number">PROJECT / 01</span></div><p class="project-type">Business application</p><h3>Administration<br/>web application</h3><p>A database-backed application built to support internal administration and everyday business workflows.</p><div class="tags"><span class="tag">ASP.NET</span><span class="tag">C#</span><span class="tag">MySQL</span></div><details class="project-details"><summary>My contribution</summary><p>Developed the application using ASP.NET, C#, and MySQL, with work across application logic, database objects, and testing.</p></details></article>
 <article class="project-card project-teal"><div aria-hidden="true" class="project-miniature"><div class="mock-receipt"><span></span><i></i><i></i><i></i><b></b></div><div class="mock-chart"><i></i><i></i><i></i><i></i></div></div><div class="project-top"><div class="project-icon"><svg aria-hidden="true" class="icon"><use href="#i-receipt"></use></svg></div><span class="project-number">PROJECT / 02</span></div><p class="project-type">Desktop application</p><h3>Billing management<br/>system</h3><p>A business application for managing billing records, customer information, and reporting in one place.</p><div class="tags"><span class="tag">VB.NET</span><span class="tag">SQL Server</span></div><details class="project-details"><summary>My contribution</summary><p>Developed the billing management system and worked with SQL Server to store billing and customer data and support reporting.</p></details></article>
 <article class="project-card project-violet"><div aria-hidden="true" class="project-miniature"><div class="mock-search"></div><div class="mock-job"><i></i><span></span></div><div class="mock-job"><i></i><span></span></div><div class="mock-job"><i></i><span></span></div></div><div class="project-top"><div class="project-icon"><svg aria-hidden="true" class="icon"><use href="#i-briefcase"></use></svg></div><span class="project-number">PROJECT / 03</span></div><p class="project-type">Web application</p><h3>Job portal<br/>web application</h3><p>A web application developed with PHP and MySQL, using MVC to structure the application.</p><div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">MVC</span></div><details class="project-details"><summary>My contribution</summary><p>Created the job portal using PHP, MySQL, and MVC methodology during my development work at The Root Tech.</p></details></article>
 </div>
-<p class="project-note">Professional project summaries. Source code and live demos are not published here.</p>
+<p class="project-note">Source code and live demos for the three professional projects are not published here.</p>
 </div>
 </section>
 <!-- EDUCATION -->
